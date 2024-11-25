@@ -59,3 +59,5 @@ fs.readFileSync('/context/example.txt', 'utf8'); // 'Cool!'
 
 fs.statSync('/context/example.txt').uid // 1000
 ```
+
+If credentials are not provided to `bindContext`, they are deep copied from the default `credentials` object.
