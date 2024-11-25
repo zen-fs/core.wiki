@@ -6,7 +6,7 @@ ZenFS is organized into a emulation and backend system. Sometimes referred to as
 
 ### Emulation
 
-The emulation layer converts Node.js API calls into method calls on backends. It handles path translation and permissions.
+The emulation layer converts Node.js API calls into method calls on backends. It handles path translation (including symlinks) and permissions.
 
 ### Backends
 
