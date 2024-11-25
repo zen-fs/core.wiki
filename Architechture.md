@@ -2,8 +2,6 @@
 > This article is still being worked on and is not finished.
 
 
-# Architecture
-
 ZenFS is organized into a emulation and backend system. Sometimes referred to as layers, these are the two primary concepts that work together.
 
 ### Emulation
