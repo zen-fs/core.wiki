@@ -21,7 +21,7 @@ Backends sits behind the emulation layer and handles configuration of a `FileSys
 
 Contexts are a way you can completely isolate different parts of your file system tree. They are analogous to a sub-set of a process, and could be used as a basis for processes.
 
-You can get access to a context in a few ways. The most straight forward is using `chroot`, which also existing on contexts:
+You can get access to a context in a few ways. The most straight forward is using `chroot`, which also exists on contexts:
 
 ```ts
 import { fs } from '@zenfs/core';
