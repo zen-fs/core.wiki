@@ -14,4 +14,4 @@ Backends sits behind the emulation layer and handles configuration of a `FileSys
 
 ### `FileSystem`
 
-`FileSystem` provides the base functionality of backends. Put simply, `FileSystem` is an abstraction of any arbitrary storage medium.
+`FileSystem` provides the functionality of backends. Put simply, `FileSystem` is an abstraction of any arbitrary storage medium.
