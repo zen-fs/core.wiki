@@ -1,0 +1,1 @@
+Welcome to the `@zenfs/core` wiki! It is still being worked on, please be patient.
